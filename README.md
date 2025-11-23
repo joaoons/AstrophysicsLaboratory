@@ -2,6 +2,11 @@
 
 This repository contains code for the **Astrophysics Lab** course project, focused on observing and analyzing the planetary nebula **M27 (Dumbbell Nebula)** at the CIGeoE Astronomical Observatory in Lisbon.
 
+## Collaborators
+This project was completed in collaboration with:  
+- Maria Colaço  
+- Hector Cabo
+
 ## Project Objectives
 
 - Understand the properties and chemical composition of a nebula  
