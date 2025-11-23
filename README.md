@@ -16,7 +16,7 @@ This repository contains code for the **Astrophysics Lab** course project, focus
   - `calib.py` – Calibration routines for raw images
   - `aperture_r.py`, `aperture_g.py`, `aperture_b.py` – Aperture photometry for red, green, and blue filters
   - `photometry.py` – Photometric analysis and flux measurements
-  - `gaia.py` – Cross-match or reference star catalog utilities
+  - `gaia.py` – Cross-match star catalog utilities
   - `rgb.py` – Combine processed images into a color-composite
 
 - **Figures**
